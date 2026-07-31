@@ -1,0 +1,30 @@
+# mcp-clickhouse local config (optional Cursor / Claude Desktop)
+
+Point your MCP client at the same ClickHouse instance Cliffhanger uses.
+
+```json
+{
+  "mcpServers": {
+    "clickhouse": {
+      "command": "python",
+      "args": ["-m", "mcp_clickhouse.main"],
+      "env": {
+        "CLICKHOUSE_HOST": "localhost",
+        "CLICKHOUSE_PORT": "8123",
+        "CLICKHOUSE_USER": "default",
+        "CLICKHOUSE_PASSWORD": "",
+        "CLICKHOUSE_DATABASE": "default",
+        "CLICKHOUSE_SECURE": "false"
+      }
+    }
+  }
+}
+```
+
+Install the server:
+
+```bash
+pip install mcp-clickhouse
+```
+
+At runtime the FastAPI agent also launches this process via stdio (`backend/app/mcp_clickhouse.py`) so ClickHouse queries go through the official MCP tool `run_select_query`.
