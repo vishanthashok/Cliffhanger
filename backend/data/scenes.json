@@ -1,0 +1,130 @@
+[
+  {
+    "episode_id": "night_shift_e1",
+    "start_second": 0,
+    "end_second": 90,
+    "scene_type": "action",
+    "has_music": 1,
+    "subtitle_text": "A siren cuts through the rain as Unit 7 races downtown."
+  },
+  {
+    "episode_id": "night_shift_e1",
+    "start_second": 91,
+    "end_second": 240,
+    "scene_type": "dialogue",
+    "has_music": 0,
+    "subtitle_text": "Captain Ruiz: \"We don't leave anyone behind tonight.\""
+  },
+  {
+    "episode_id": "night_shift_e1",
+    "start_second": 241,
+    "end_second": 320,
+    "scene_type": "flashback",
+    "has_music": 0,
+    "subtitle_text": "Twenty years earlier…"
+  },
+  {
+    "episode_id": "night_shift_e1",
+    "start_second": 321,
+    "end_second": 580,
+    "scene_type": "action",
+    "has_music": 1,
+    "subtitle_text": "The warehouse doors explode open — hostages scatter."
+  },
+  {
+    "episode_id": "night_shift_e1",
+    "start_second": 581,
+    "end_second": 720,
+    "scene_type": "dialogue",
+    "has_music": 0,
+    "subtitle_text": "Detective Hale explains the case chronology in exhaustive detail for nearly two minutes."
+  },
+  {
+    "episode_id": "night_shift_e1",
+    "start_second": 721,
+    "end_second": 1700,
+    "scene_type": "action",
+    "has_music": 1,
+    "subtitle_text": "Chase sequence through the elevated train yard."
+  },
+  {
+    "episode_id": "night_shift_e1",
+    "start_second": 1701,
+    "end_second": 1800,
+    "scene_type": "credits",
+    "has_music": 1,
+    "subtitle_text": "End credits."
+  },
+  {
+    "episode_id": "night_shift_e2",
+    "start_second": 0,
+    "end_second": 140,
+    "scene_type": "recap",
+    "has_music": 1,
+    "subtitle_text": "Previously on Night Shift…"
+  },
+  {
+    "episode_id": "night_shift_e2",
+    "start_second": 141,
+    "end_second": 400,
+    "scene_type": "dialogue",
+    "has_music": 0,
+    "subtitle_text": "Hale confronts Ruiz about the missing evidence bag."
+  },
+  {
+    "episode_id": "night_shift_e2",
+    "start_second": 401,
+    "end_second": 1100,
+    "scene_type": "action",
+    "has_music": 1,
+    "subtitle_text": "Raid on the docks — gunfire and floodlights."
+  },
+  {
+    "episode_id": "night_shift_e2",
+    "start_second": 1101,
+    "end_second": 1700,
+    "scene_type": "dialogue",
+    "has_music": 0,
+    "subtitle_text": "Interrogation room: the informant finally talks."
+  },
+  {
+    "episode_id": "night_shift_e2",
+    "start_second": 1701,
+    "end_second": 1800,
+    "scene_type": "credits",
+    "has_music": 1,
+    "subtitle_text": "End credits."
+  },
+  {
+    "episode_id": "night_shift_e3",
+    "start_second": 0,
+    "end_second": 200,
+    "scene_type": "title_card",
+    "has_music": 1,
+    "subtitle_text": "Night Shift — Season Finale"
+  },
+  {
+    "episode_id": "night_shift_e3",
+    "start_second": 201,
+    "end_second": 900,
+    "scene_type": "action",
+    "has_music": 1,
+    "subtitle_text": "Final stand at the precinct rooftop."
+  },
+  {
+    "episode_id": "night_shift_e3",
+    "start_second": 901,
+    "end_second": 1350,
+    "scene_type": "dialogue",
+    "has_music": 0,
+    "subtitle_text": "Ruiz: \"This is where it ends.\""
+  },
+  {
+    "episode_id": "night_shift_e3",
+    "start_second": 1351,
+    "end_second": 1800,
+    "scene_type": "credits",
+    "has_music": 1,
+    "subtitle_text": "Credits roll early over an empty hallway shot."
+  }
+]

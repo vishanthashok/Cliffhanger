@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+clickhouse-connect
+google-cloud-aiplatform
+pydantic
+python-dotenv
+mcp
+httpx
+# Official ClickHouse MCP server (hackathon track — used at runtime by app/mcp_clickhouse.py)
+mcp-clickhouse
